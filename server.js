@@ -73,7 +73,7 @@ const setCacheHeaders = (req, res, next) => {
     res.setHeader('Expires', new Date(Date.now() + 31536000000).toUTCString());
   }
   // Images - very long cache
-  else if (/\.(png|jpg|jpeg|gif|svg|webp|ico)$/i.test(path)) {
+  else if (path.startsWith('/assets/') && /\.(png|jpg|jpeg|gif|svg|webp|avif|ico)$/i.test(path)) {
     res.setHeader('Cache-Control', 'public, max-age=31536000, immutable'); // 1 year
     res.setHeader('Expires', new Date(Date.now() + 31536000000).toUTCString());
   }
@@ -106,8 +106,8 @@ app.use(setCacheHeaders);
 
 // Serve static files with optimized settings
 app.use(express.static('dist', {
-  maxAge: '1y',
-  immutable: true,
+  maxAge: 0,
+  immutable: false,
   etag: true,
   lastModified: true,
   setHeaders: (res, path) => {
@@ -119,10 +119,8 @@ app.use(express.static('dist', {
 }));
 
 // Handle SPA routing
-app.get('*', (req, res) => {
-  // Serve index.html for all routes (SPA)
-  res.sendFile(join(__dirname, 'dist', 'index.html'));
-});
+// This portfolio has one page; unknown paths must return 404 rather than duplicate HTML.
+app.use((req, res) => { res.status(404).type('text').send('Page not found'); });
 
 // Error handling
 app.use((err, req, res, next) => {

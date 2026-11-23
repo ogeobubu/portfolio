@@ -14,8 +14,8 @@ button,a { font:inherit; } button { color:inherit; } a { color:inherit; text-dec
 .identity-panel h1::after { content:'↗'; display:inline-block; margin-left:.1em; color:var(--accent); font-family:Georgia,serif; font-weight:500; }
 .intro-line { max-width:440px; color:var(--muted); font-size:1.04rem; line-height:1.75; }
 .side-nav { display:flex; flex-direction:column; align-items:flex-start; gap:clamp(.7rem,1.7vh,1.1rem); margin-top:clamp(2rem,6vh,5rem); }
-.side-nav button { display:grid; grid-template-columns:25px 45px auto; align-items:center; gap:.8rem; padding:0; border:0; background:none; color:var(--faint); cursor:pointer; font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace; font-size:.7rem; text-transform:uppercase; letter-spacing:.13em; transition:color .25s ease; }
-.side-nav i { width:28px; height:1px; background:currentColor; transition:width .25s ease; } .side-nav button:hover,.side-nav button.active { color:var(--text); } .side-nav button.active i { width:45px; background:var(--accent); }
+.side-nav a { display:grid; grid-template-columns:25px 45px auto; align-items:center; gap:.8rem; padding:0; border:0; background:none; color:var(--faint); cursor:pointer; font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace; font-size:.7rem; text-transform:uppercase; letter-spacing:.13em; transition:color .25s ease; }
+.side-nav i { width:28px; height:1px; background:currentColor; transition:width .25s ease; } .side-nav a:hover,.side-nav a.active { color:var(--text); } .side-nav a.active i { width:45px; background:var(--accent); }
 .identity-footer { display:flex; align-items:center; flex-wrap:wrap; gap:1.25rem; color:var(--muted); }
 .availability { display:flex; align-items:center; gap:.55rem; font-size:.73rem; } .availability i { width:7px; height:7px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 5px var(--accent-soft); }
 .socials { display:flex; gap:.8rem; } .socials a { transition:color .2s,transform .2s; } .socials a:hover,.socials a:focus-visible { color:var(--accent); transform:translateY(-2px); }

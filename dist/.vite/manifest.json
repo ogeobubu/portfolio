@@ -1,0 +1,73 @@
+{
+  "_icons-vendor-CgQz38uu.js": {
+    "file": "assets/js/icons-vendor-CgQz38uu.js",
+    "name": "icons-vendor",
+    "imports": [
+      "_react-vendor-DtX1tuCI.js"
+    ]
+  },
+  "_react-vendor-DtX1tuCI.js": {
+    "file": "assets/js/react-vendor-DtX1tuCI.js",
+    "name": "react-vendor"
+  },
+  "index.html": {
+    "file": "assets/js/index-e5Llw3H8.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_react-vendor-DtX1tuCI.js",
+      "_icons-vendor-CgQz38uu.js"
+    ],
+    "css": [
+      "assets/index--aiau8Y-.css"
+    ],
+    "assets": [
+      "assets/images/main-portrait-CXdnRMNq.webp",
+      "assets/images/exampreps360-D1NHRWAi.webp",
+      "assets/images/foodmartex_mobile-DysGj_Us.webp",
+      "assets/images/foodmartex-BlwzOF3_.webp",
+      "assets/images/amldecoded-Ddyedf4u.webp",
+      "assets/images/perfumegardenhotel-BxnLnpQb.webp",
+      "assets/images/emeritusgadget-BkNi0u3L.webp",
+      "assets/images/squareboxng-CmOcWc7o.webp",
+      "assets/images/vendstash-BP8CSqM-.webp"
+    ]
+  },
+  "src/components/img/amldecoded.webp": {
+    "file": "assets/images/amldecoded-Ddyedf4u.webp",
+    "src": "src/components/img/amldecoded.webp"
+  },
+  "src/components/img/emeritusgadget.webp": {
+    "file": "assets/images/emeritusgadget-BkNi0u3L.webp",
+    "src": "src/components/img/emeritusgadget.webp"
+  },
+  "src/components/img/exampreps360.webp": {
+    "file": "assets/images/exampreps360-D1NHRWAi.webp",
+    "src": "src/components/img/exampreps360.webp"
+  },
+  "src/components/img/foodmartex.webp": {
+    "file": "assets/images/foodmartex-BlwzOF3_.webp",
+    "src": "src/components/img/foodmartex.webp"
+  },
+  "src/components/img/foodmartex_mobile.webp": {
+    "file": "assets/images/foodmartex_mobile-DysGj_Us.webp",
+    "src": "src/components/img/foodmartex_mobile.webp"
+  },
+  "src/components/img/main-portrait.webp": {
+    "file": "assets/images/main-portrait-CXdnRMNq.webp",
+    "src": "src/components/img/main-portrait.webp"
+  },
+  "src/components/img/perfumegardenhotel.webp": {
+    "file": "assets/images/perfumegardenhotel-BxnLnpQb.webp",
+    "src": "src/components/img/perfumegardenhotel.webp"
+  },
+  "src/components/img/squareboxng.webp": {
+    "file": "assets/images/squareboxng-CmOcWc7o.webp",
+    "src": "src/components/img/squareboxng.webp"
+  },
+  "src/components/img/vendstash.webp": {
+    "file": "assets/images/vendstash-BP8CSqM-.webp",
+    "src": "src/components/img/vendstash.webp"
+  }
+}

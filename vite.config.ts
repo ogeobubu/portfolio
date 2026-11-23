@@ -1,19 +1,22 @@
-import { defineConfig } from 'vite';
+import { defineConfig, loadEnv } from 'vite';
+import { title, description, siteUrl, escapeHtml } from './scripts/seo.mjs';
 import { compression } from 'vite-plugin-compression2'
 import { visualizer } from 'rollup-plugin-visualizer'
 
-export default defineConfig({
-  base: './',
+export default defineConfig(({ mode }) => {
+  const url = siteUrl(process.env.VITE_SITE_URL || loadEnv(mode, process.cwd(), '').VITE_SITE_URL);
+  return {
+  base: '/',
   plugins: [
-    // Gzip compression for all assets
+    {
+      name: 'portfolio-seo',
+      transformIndexHtml(html) {
+        return html.replaceAll('__SITE_URL__', escapeHtml(url)).replaceAll('__SEO_TITLE__', escapeHtml(title)).replaceAll('__SEO_DESCRIPTION__', escapeHtml(description));
+      },
+    },
     compression({
-      algorithm: 'gzip',
-      exclude: [/\.(br)$ /, /\.(gz)$/],
-    }),
-    // Brotli compression for better compression ratios
-    compression({
-      algorithm: 'brotliCompress',
-      exclude: [/\.(br)$ /, /\.(gz)$/],
+      algorithms: ['gzip', 'brotliCompress'],
+      exclude: [/\.(br|gz)$/, /stats\.html$/],
     }),
     // Bundle analyzer for optimization insights
     visualizer({
@@ -27,6 +30,7 @@ export default defineConfig({
   
   // Build optimization
   build: {
+    manifest: true,
     // Enable source maps for debugging
     sourcemap: false,
     
@@ -81,7 +85,7 @@ export default defineConfig({
     strictPort: true,
     host: true,
     // Enable compression in development
-    compress: true,
+
     // Optimize HMR
     hmr: {
       overlay: false,
@@ -90,7 +94,7 @@ export default defineConfig({
   
   // Preview server optimization
   preview: {
-    compress: true,
+
     host: true,
   },
   
@@ -107,4 +111,5 @@ export default defineConfig({
   css: {
     devSourcemap: false,
   },
+  };
 });

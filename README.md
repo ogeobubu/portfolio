@@ -66,3 +66,13 @@ This section has moved here: https://facebook.github.io/create-react-app/docs/de
 ### `yarn build` fails to minify
 
 This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+
+### SEO and static rendering
+
+Deploy the output of `npm run build` (not `vite build` alone). Vite builds the assets, then `scripts/prerender.mjs` renders the actual React application into `dist/index.html`, generates linked JSON-LD from the same project data, and regenerates robots.txt, sitemap.xml and compressed HTML. The client hydrates this HTML. No browser or production rendering service is required. Use `npm run build -- --mode staging` for a matching `.env.staging` build.
+
+Copy `.env.example` to `.env.production.local` and set `VITE_SITE_URL` to the final public origin. The default is the previously configured `https://ogeobubu.dev/`. Set `VITE_SITE_LASTMOD` when content changes. Sitemap entries cover real pages only; section fragments are not separate URLs. Keep the existing GitHub, LinkedIn and X URLs accurate. No education or alumni information has been assumed.
+
+`public/og-image.png`, favicon, Apple icon and manifest icons are complete assets. To regenerate them after a branding change, run `node scripts/generate-seo-assets.mjs`. Fonts use local system stacks, avoiding network font requests and font loading shifts. Existing screenshots are WebP; the portrait has high fetch priority, while project screenshots load lazily with reserved dimensions. The production server caches hashed assets for a year and allows unversioned branding assets to refresh.
+
+Verify the deployed homepage with Google's Rich Results Test, URL Inspection and PageSpeed Insights. Structured data describes the content; Google determines rich-result eligibility. Software projects have no invented ratings, reviews or offers. Actual Core Web Vitals require browser/field measurements after deployment. Submit `/sitemap.xml` to Search Console. If hosting supplies a CSP header, allow the generated JSON-LD SHA-256 hash (in the built HTML's CSP) there too. Changes to JSON-LD require rebuilding.
