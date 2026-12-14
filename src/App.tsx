@@ -9,6 +9,7 @@ import amlDecodedImage from './components/img/amldecoded.webp';
 import perfumeGardenImage from './components/img/perfumegardenhotel.webp';
 import emeritusImage from './components/img/emeritusgadget.webp';
 import squareboxImage from './components/img/squareboxng.webp';
+import prettyConceptImage from './components/img/prettyconcept.webp';
 import vendstashImage from './components/img/vendstash.webp';
 
 type Experience = { period: string; role: string; company: string; description: string; achievements: string[]; technologies: string[] };
@@ -22,6 +23,7 @@ const experiences: Experience[] = [
 ];
 
 export const projects: Project[] = [
+  { name: 'Pretty Concept', label: 'E-commerce', period: 'Nov 4 2026', description: 'I led the release of Pretty Concept’s website for its store and beauty spa in Mayfair, Ile-Ife. Over one month, our team uploaded more than 6,000 items to the online catalog. Customers can browse groceries and skincare or book a spa treatment.', href: 'https://prettyconcept.com.ng/', image: prettyConceptImage, technologies: ['E-commerce', 'Spa booking'] },
   { name: 'ExamPreps-360', label: 'Education platform', period: 'Aug 2026 — Present', description: 'Web and mobile CBT practice for 19,000+ students, backed by 120,000+ questions, automated scoring, gamified learning and secure subscriptions.', href: 'https://exampreps360.online/', image: examPrepsImage, technologies: ['React', 'React Native', 'Nest.js', 'PostgreSQL', 'Paystack'] },
   { name: 'Foodmartex Mobile', label: 'Delivery app', period: 'Nov 2025', description: 'A cross-platform food and grocery app with merchant discovery, live rider maps, wallet integration, cached navigation and local rewards.', href: 'https://play.google.com/store/apps/details?id=com.foodmartex.customer&hl=en', image: foodmartexMobileImage, technologies: ['React Native', 'Redux', 'React Query', 'Maps'] },
   { name: 'FoodMartex Ecosystem', label: 'Multi-vendor delivery', period: 'Nov 2025 — Present', description: 'A scalable ordering ecosystem for food, groceries, pharmacy and laundry, with dedicated customer, vendor and admin operations.', href: 'https://foodmartex.online/', image: foodmartexImage, technologies: ['React', 'TypeScript', 'Node.js', 'Paystack', 'REST APIs'] },

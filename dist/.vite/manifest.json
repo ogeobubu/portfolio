@@ -11,7 +11,7 @@
     "name": "react-vendor"
   },
   "index.html": {
-    "file": "assets/js/index-e5Llw3H8.js",
+    "file": "assets/js/index-4E3oU0Dj.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -31,6 +31,7 @@
       "assets/images/perfumegardenhotel-BxnLnpQb.webp",
       "assets/images/emeritusgadget-BkNi0u3L.webp",
       "assets/images/squareboxng-CmOcWc7o.webp",
+      "assets/images/prettyconcept-c3TbCZVE.webp",
       "assets/images/vendstash-BP8CSqM-.webp"
     ]
   },
@@ -61,6 +62,10 @@
   "src/components/img/perfumegardenhotel.webp": {
     "file": "assets/images/perfumegardenhotel-BxnLnpQb.webp",
     "src": "src/components/img/perfumegardenhotel.webp"
+  },
+  "src/components/img/prettyconcept.webp": {
+    "file": "assets/images/prettyconcept-c3TbCZVE.webp",
+    "src": "src/components/img/prettyconcept.webp"
   },
   "src/components/img/squareboxng.webp": {
     "file": "assets/images/squareboxng-CmOcWc7o.webp",
